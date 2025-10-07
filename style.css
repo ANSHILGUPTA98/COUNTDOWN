@@ -1,0 +1,27 @@
+body{
+   background-color: rgb(78,78,87);
+   color: pink;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 0;
+   height: 100vh;
+}
+.container{
+    width:80%;
+    max-width: 650px;
+    margin:0 auto;
+    background-color: red;
+    padding:20px;
+    border-radius: 50px;
+
+
+
+}
+h1{
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+#countdown{
+    display: flex;
+}
